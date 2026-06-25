@@ -23,6 +23,9 @@ metadata:
     # browse the tasks you want to include from hub on https://hub.tekton.dev/
     #
     # pipelinesascode.tekton.dev/task-2: "[curl, buildah]"
+    
+    # in github apps, pac doen't add comment, only in case of invalid cel expression event, pac adds a comment in PR
+    pipelinesascode.tekton.dev/on-cel-expression: invalid-cel-expression
 
     # how many runs we want to keep attached to this event
     pipelinesascode.tekton.dev/max-keep-runs: "5"
